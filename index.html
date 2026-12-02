@@ -52,11 +52,11 @@ button.copiar.ok{background:var(--pine);color:var(--card)}
 </head>
 <body>
 <div class="wrap" id="root"></div>
-<script type="application/json" id="state">{"recebido":20795,"contas":[{"id":"casa","nome":"Casa ano novo","detalhe":"Parcela 5 de 6","tipo":"PIX","codigo":"221.545.958-12","valor":768.5,"pago":null},{"id":"thiago","nome":"Thiago personal","detalhe":"","tipo":"PIX","codigo":"340978338-55","valor":1900,"pago":null},{"id":"jeff","nome":"Tio Jeff","detalhe":"","tipo":"PIX","codigo":"179221668-85","valor":430,"pago":null},{"id":"enel","nome":"Enel","detalhe":"Conta de luz","tipo":"Boleto","codigo":"23792372059022491107466003432706615980000064145","valor":641.45,"pago":null},{"id":"cantina","nome":"Cantina da escola","detalhe":"","tipo":"PIX","codigo":"11915802018","valor":1800,"pago":null},{"id":"visa","nome":"Fatura do cartão Visa","detalhe":"","tipo":"Boleto","codigo":"34191750909268277252750484150003915900000018700","valor":187,"pago":null},{"id":"fono","nome":"Fono","detalhe":"","tipo":"Boleto","codigo":"07790001161201377749008685710959116000000144000","valor":1440,"pago":null}]}</script>
+<script type="application/json" id="state">{"recebido":27753.48,"contas":[{"id":"thiago","nome":"Thiago personal","detalhe":"","tipo":"PIX","codigo":"340978338-55","valor":1500,"pago":null},{"id":"jeff","nome":"Tio Jeff","detalhe":"","tipo":"PIX","codigo":"179221668-85","valor":430,"pago":null},{"id":"enel","nome":"Enel","detalhe":"Conta de luz","tipo":"PIX","codigo":"00020126580014BR.GOV.BCB.PIX01368bf8f4bf-8d9b-4d8b-b8c7-dd1e4a787ca45204000053039865406696.695802BR5925ENEL DISTRIBUICAO SAO PAU6009SAO PAULO610801000000621605120107901224266304B44B","valor":696.69,"pago":null},{"id":"fatura","nome":"Fatura do cartão","detalhe":"","tipo":"Boleto","codigo":"","valor":7128.41,"pago":"02/12"},{"id":"fono","nome":"Fono","detalhe":"","tipo":"Boleto","codigo":"34191570070000723872889936870008816560000108000","valor":1080,"pago":null}]}</script>
 <script id="app">
 (function(){
   var state = JSON.parse(document.getElementById('state').textContent);
-  var LS = 'contas-out26-local';
+  var LS = 'contas-dez26-local';
   var modo = 'carregando'; // 'compartilhado' | 'local'
   var art = null, timer = null;
   var brl = function(v){ return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}); };
